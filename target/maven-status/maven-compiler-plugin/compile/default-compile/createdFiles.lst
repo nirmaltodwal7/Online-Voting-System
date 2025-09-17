@@ -1,0 +1,14 @@
+com\voting\model\Vote.class
+com\voting\database\DatabaseConnection.class
+com\voting\dao\ElectionDAO.class
+com\voting\dao\VoterDAO.class
+com\voting\model\Voter.class
+com\voting\service\VotingService$ElectionStatistics.class
+com\voting\service\VotingService.class
+com\voting\service\VoterService.class
+com\voting\dao\CandidateDAO.class
+com\voting\database\DatabaseInitializer.class
+com\voting\dao\VoteDAO.class
+com\voting\model\Election.class
+com\voting\model\Candidate.class
+com\voting\OnlineVotingSystem.class
